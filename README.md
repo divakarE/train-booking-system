@@ -14,4 +14,4 @@ Note:
 - Data files (.ser) will be created in the project root (data/ directory) on first run.
 - Admin credentials (default):
     username: admin
-    password: admin123
+    password: admin1234
